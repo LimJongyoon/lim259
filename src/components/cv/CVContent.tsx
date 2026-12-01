@@ -103,6 +103,12 @@ export default function CVContent({
                     {e.degree[lang]}, GPA: {e.gpa}
                   </span>
 
+                  {e.thesis?.[lang] && (
+                    <div className="text-neutral-600 text-[13px] mt-1">
+                      {e.thesis[lang]}
+                    </div>
+                  )}
+
                   {e.coursework?.[lang] && (
                     <div className="text-neutral-600 text-[13px] mt-1 italic">
                       {e.coursework[lang]}

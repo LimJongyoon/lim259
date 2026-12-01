@@ -16,9 +16,9 @@ scope:
 thumbnail: "/projects/MMCA.png"
 
 title:
-  en: "MMCA Storage Chat Glasses: AI Docent Application with Meta Ray-ban"
-  kr: "청주관 수장고 AI 도슨트 모바일 애플리케이션 with Meta Ray-ban"
-  jp: "清州館 収蔵庫 AIドーセント モバイルアプリケーション with Meta Ray-ban"
+  en: "MMCA Storage Chat Glasses: AI Docent Application with Meta Ray-Ban"
+  kr: "청주관 수장고 AI 도슨트 모바일 애플리케이션 with Meta Ray-Ban"
+  jp: "清州館 収蔵庫 AIドーセント モバイルアプリケーション with Meta Ray-Ban"
 
 affiliation:
   - en: "AI-powered mobile docent application for museum storage exhibitions"

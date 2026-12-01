@@ -16,11 +16,16 @@ export const cvContent = {
       },
 
       degree: {
-        en: "M.S., Art & Technology",
-        kr: "석사, 아트 & 테크놀로지",
-        jp: "修士, アート & テクノロジー",
+        en: "M.A.S., Media Arts & Technology",
+        kr: "석사 (M.A.S.), 미디어 아트 & 테크놀로지",
+        jp: "修士 (M.A.S.), メディアアート & テクノロジー",
       },
       gpa: "3.89 / 4.30",
+      thesis: {
+        en: "Thesis: HapTug: Controller-linked Force-feedback Haptic Devices for Tug Feelings in Virtual Reality",
+        kr: "학위논문: HapTug: Controller-linked Force-feedback Haptic Devices for Tug Feelings in Virtual Reality",
+        jp: "学位論文: HapTug: Controller-linked Force-feedback Haptic Devices for Tug Feelings in Virtual Reality",
+      },
       coursework: {
         en: "",
         kr: "",
@@ -130,7 +135,7 @@ export const cvContent = {
         kr: ["서울"],
         jp: ["ソウル"],
       },
-      year: "2016-2017",
+      year: "2016–2017",
       details: {
         en: [
           "Conducted OpenCV-based image stitching experiments and analyzed classical computer vision algorithms using Python",

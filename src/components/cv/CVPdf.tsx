@@ -91,6 +91,16 @@ export function CVPdf({ lang }: { lang: Lang }) {
               <Text style={withFont(styles.entryBody, lang)}>
                 {e.degree[lang]}, GPA: {e.gpa}
               </Text>
+              {e.thesis?.[lang] && (
+                <Text
+                  style={[
+                    ...withFont(styles.entryBody, lang),
+                    { fontSize: 10, marginTop: 2 },
+                  ]}
+                >
+                  {e.thesis[lang]}
+                </Text>
+              )}
               {e.coursework?.[lang] && (
                 <Text
                   style={[

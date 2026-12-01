@@ -23,9 +23,9 @@ affiliation:
   - en: "Pen-shaped spatial input device attached to VR controllers"
     kr: "VR 컨트롤러에 부착하여 사용하는 펜형 공간 추적 입력 디바이스"
     jp: "VRコントローラーに装着して使うペン型の空間トラッキング入力デバイス"
-  - en: "Exhibited at Korea Electronics Show 2022"
-    kr: "Korea Electronics Show 2022 전시"
-    jp: "Korea Electronics Show 2022 出展"
+  - en: "Exhibited at CHTF 2023, Shenzhen"
+    kr: "CHTF 2023 전시, 중국 선전"
+    jp: "CHTF 2023 出展、中国 深圳"
 
 media:
   video: "https://www.youtube.com/embed/TAGLARW4-vk?si=xM7ynV1IuExiipMm" 
